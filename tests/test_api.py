@@ -2,7 +2,7 @@ from api.main import health, history, predict
 
 
 def test_health():
-    assert health() == {"status": "ok"}
+    assert health() == {"status": "ko"}
 
 
 def test_predict():
