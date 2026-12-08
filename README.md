@@ -74,3 +74,7 @@ Ce projet est développé en équipe avec Git et GitHub.
 
 Le développement est organisé en branches de fonctionnalités.
 Les modifications sont examinées au moyen de Pull Requests.
+
+## Intégration continue
+
+Le projet est construit et testé automatiquement avec Jenkins.
