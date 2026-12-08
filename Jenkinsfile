@@ -23,4 +23,9 @@ pipeline {
             }
         }
     }
+    post {
+        success {
+            archiveArtifacts artifacts: 'dist/*.tar.gz', fingerprint: true
+        }
+    }
 }
